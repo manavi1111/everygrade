@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trade Support Services - Evergrade</title>
+    <meta name="description"
+        content="From documentation to global expansion, we support every step of your trade journey.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons (if needed/available, otherwise SVG) -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+        (function () {
+            emailjs.init({
+                publicKey: "YOUR_EMAILJS_PUBLIC_KEY",
+            });
+        })();
+    </script>
+</head>
+
+<body class="services-page">
+    <!-- Header / Navbar -->
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.svg" alt="Evergrade" class="logo-img">
+            </a>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="has-dropdown">
+                        <a href="exports.html" class="nav-link">Exports <span class="dropdown-arrow">▼</span></a>
+                        <div class="dropdown-menu">
+                            <a href="products.html?type=export&category=grains">Grains & Cereals</a>
+                            <a href="products.html?type=export&category=textiles">Textiles</a>
+                            <a href="products.html?type=export&category=agro">Agro-Commodities</a>
+                            <a href="products.html?type=export&category=chemicals">Chemicals</a>
+                            <a href="products.html?type=export&category=engineering">Engineering</a>
+                        </div>
+                    </li>
+                    <li class="has-dropdown">
+                        <a href="imports.html" class="nav-link">Imports <span class="dropdown-arrow">▼</span></a>
+                        <div class="dropdown-menu">
+                            <a href="products.html?type=import">All Imports</a>
+                            <a href="products.html?type=import&category=electronics">Electronics</a>
+                            <a href="products.html?type=import&category=machinery">Machinery</a>
+                        </div>
+                    </li>
+                    <li><a href="services.html" class="nav-link active">Services</a></li>
+                    <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="resources.html" class="nav-link">Resources</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div id="auth-container" style="display: flex; gap: 10px; align-items: center;">
+                    <button class="btn btn-primary trigger-auth-login"
+                        onclick="window.openAuthModal && window.openAuthModal('login')">Log In</button>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Services Hero -->
+        <section class="services-hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="section-label-hero">&mdash; SERVICES &mdash;</span>
+                    <h1>Trade Support Services</h1>
+                    <p class="hero-subtext">From documentation to global expansion, we support every step</p>
+                    <button type="button" class="btn btn-primary btn-lg" id="openConsultationModal">Schedule Free
+                        Consultation</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Transaction Support Section -->
+        <section class="support-section">
+            <div class="container">
+                <div class="section-header text-left">
+                    <h2>Transaction Support</h2>
+                </div>
+                <div class="support-grid">
+                    <!-- Card 1: Documentation -->
+                    <div class="support-card">
+                        <div class="card-icon-box orange-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                                <polyline points="10 9 9 9 8 9"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Documentation Support</h3>
+
+                        <ul class="feature-list">
+                            <li>
+                                <span class="check-icon">✓</span> B/L & Invoices
+                            </li>
+                            <li>
+                                <span class="check-icon">✓</span> Customs declarations
+                            </li>
+                            <li>
+                                <span class="check-icon">✓</span> Certificate of Origin
+                            </li>
+                            <li>
+                                <span class="check-icon">✓</span> Compliance checks
+                            </li>
+                        </ul>
+                        <p class="card-footer-text">Timeline: 2-3 business days</p>
+                    </div>
+
+                    <!-- Card 2: Trade Finance -->
+                    <div class="support-card">
+                        <div class="card-icon-box orange-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <line x1="12" y1="1" x2="12" y2="23"></line>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                            </svg>
+                        </div>
+                        <h3>Trade Finance</h3>
+
+                        <ul class="feature-list">
+                            <li><span class="check-icon">✓</span> LC facilitation</li>
+                            <li><span class="check-icon">✓</span> Invoice financing</li>
+                            <li><span class="check-icon">✓</span> Payment negotiation</li>
+                            <li><span class="check-icon">✓</span> Currency guidance</li>
+                        </ul>
+                        <p class="card-footer-text">Timeline: Based on deal size</p>
+                    </div>
+
+                    <!-- Card 3: Compliance Guidance -->
+                    <div class="support-card">
+                        <div class="card-icon-box orange-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                            </svg>
+                        </div>
+                        <h3>Compliance Guidance</h3>
+
+                        <ul class="feature-list">
+                            <li><span class="check-icon">✓</span> Country regulations</li>
+                            <li><span class="check-icon">✓</span> Tariff calculations</li>
+                            <li><span class="check-icon">✓</span> Certifications</li>
+                            <li><span class="check-icon">✓</span> Quarterly updates</li>
+                        </ul>
+                        <p class="card-footer-text">Timeline: 28+ countries covered</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mentorship Program Section -->
+        <section class="mentorship-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Mentorship Program</h2>
+                </div>
+                <div class="mentorship-grid">
+                    <!-- Free Plan -->
+                    <div class="mentorship-card">
+                        <div class="plan-header">
+                            <h3>Free</h3>
+                            <div class="plan-price">
+                                <span class="currency">₹</span>0<span class="price-asterisk">*</span> <span
+                                    class="period">/30 days</span>
+                            </div>
+                        </div>
+                        <ul class="feature-list">
+                            <li><span class="check-icon">✓</span> Mentor assignment</li>
+                            <li><span class="check-icon">✓</span> Export readiness assessment</li>
+                            <li><span class="check-icon">✓</span> Goal setting & roadmap</li>
+                            <li><span class="check-icon">✓</span> Resource library</li>
+                            <li><span class="check-icon">✓</span> Weekly Q&A sessions</li>
+                        </ul>
+                        <div class="plan-action">
+                            <a href="become-supplier.html" class="btn btn-outline-dark full-width">Get Started</a>
+                        </div>
+                    </div>
+
+                    <!-- Starter Plan -->
+                    <div class="mentorship-card selected-plan">
+                        <div class="popular-badge">Most Popular</div>
+                        <div class="plan-header">
+                            <h3>Starter</h3>
+                            <div class="plan-price">
+                                <span class="currency">₹</span>5,000<span class="price-asterisk">*</span> <span
+                                    class="period">/per month</span>
+                            </div>
+                        </div>
+                        <ul class="feature-list">
+                            <li><span class="check-icon">✓</span> Everything in Free</li>
+                            <li><span class="check-icon">✓</span> Weekly mentor calls (45 min)</li>
+                            <li><span class="check-icon">✓</span> Documentation support</li>
+                            <li><span class="check-icon">✓</span> First buyer introduction</li>
+                            <li><span class="check-icon">✓</span> Market guidance</li>
+                            <li style="color:#15803d;font-weight:500;"><span class="check-icon"
+                                    style="color:#16a34a;">✓</span> 100% Money-back guarantee (60 days)</li>
+                        </ul>
+                        <div class="plan-action">
+                            <a href="become-supplier.html" class="btn btn-outline-dark full-width">Get Started</a>
+                        </div>
+                    </div>
+
+                    <!-- Pro Plan -->
+                    <div class="mentorship-card">
+                        <div class="plan-header">
+                            <h3>Pro</h3>
+                            <div class="plan-price">
+                                <span class="currency">₹</span>15,000<span class="price-asterisk">*</span> <span
+                                    class="period">/per month</span>
+                            </div>
+                        </div>
+                        <ul class="feature-list">
+                            <li><span class="check-icon">✓</span> Everything in Starter</li>
+                            <li><span class="check-icon">✓</span> Bi-weekly mentor calls</li>
+                            <li><span class="check-icon">✓</span> Dedicated partner manager</li>
+                            <li><span class="check-icon">✓</span> 3 buyer introductions/month</li>
+                            <li><span class="check-icon">✓</span> Trade finance help</li>
+                            <li><span class="check-icon">✓</span> Market expansion support</li>
+                            <li style="color:#15803d;font-weight:500;"><span class="check-icon"
+                                    style="color:#16a34a;">✓</span> 100% Money-back guarantee (60 days)</li>
+                        </ul>
+                        <div class="plan-action">
+                            <a href="become-supplier.html" class="btn btn-outline-dark full-width">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+                <p class="tnc-note">*Terms and conditions apply.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="home-footer">
+        <div class="container">
+            <div class="home-footer-grid">
+                <div class="home-footer-brand">
+                    <a href="#" class="logo">
+                        <img src="assets/logo.svg" alt="Evergrade" class="logo-img">
+                    </a>
+                    <p class="home-footer-tagline">B2B raw materials procurement & credit platform</p>
+                    <div class="footer-social-links">
+                        <a href="#" class="social-icon-btn" aria-label="Facebook">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12c0-5.523-4.477-10-10-10z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon-btn" aria-label="Twitter">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.84 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon-btn" aria-label="LinkedIn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.454C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon-btn" aria-label="YouTube">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon-btn" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.332 3.608 1.308.975.975 1.245 2.242 1.308 3.608.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.062 1.366-.332 2.633-1.308 3.608-.975.975-2.242 1.245-3.608 1.308-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.366-.062-2.633-.332-3.608-1.308-.975-.975-1.245-2.242-1.308-3.608-.058-1.266-.07-1.646-.07-4.85s.012-3.584.07-4.85c.062-1.366.332-2.633 1.308-3.608.975-.975 2.242-1.245 3.608-1.308 1.266-.058-1.646-.07 4.85-.07M12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12s.014 3.667.072 4.947c.2 4.353 2.615 6.773 6.974 6.973 1.28.058 1.688.072 4.947.072s3.667-.014 4.947-.072c4.351-.2 6.77-2.61 6.97-6.973.058-1.28.072-1.688.072-4.947s-.014-3.667-.072-4.947c-.2-4.353-2.612-6.773-6.973-6.973C15.667.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="home-footer-col">
+                    <h4>For Exporters</h4>
+                    <ul>
+                        <li><a href="#">Start Exporting</a></li>
+                        <li><a href="#">Export Categories</a></li>
+                        <li><a href="#">Documentation Help</a></li>
+                    </ul>
+                </div>
+                <div class="home-footer-col">
+                    <h4>For Importers</h4>
+                    <ul>
+                        <li><a href="#">Browse Suppliers</a></li>
+                        <li><a href="#">Import Categories</a></li>
+                        <li><a href="#">Quality Assurance</a></li>
+                    </ul>
+                </div>
+                <div class="home-footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Evergrade</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="blog.html">Blogs</a></li>
+                        <li><a href="faq.html">FAQs</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Categories Section -->
+            <div class="footer-categories-section">
+                <h4 class="footer-categories-title">Categories</h4>
+                <div class="footer-categories-grid">
+                    <div class="footer-category-col">
+                        <a href="products.html?category=grains">Grains & Cereals</a>
+                        <a href="products.html?category=pulses">Pulses & Lentils</a>
+                        <a href="products.html?category=grocery">Grocery & Spices</a>
+                        <a href="products.html?category=agriculture">Agriculture</a>
+                        <a href="products.html?category=wood">Natural Wood</a>
+                    </div>
+                    <div class="footer-category-col">
+                        <a href="products.html?category=steel">Steel Products</a>
+                        <a href="products.html?category=nonferrous">Non Ferrous Metals</a>
+                        <a href="products.html?category=polymers">Polymers & Plastics</a>
+                        <a href="products.html?category=chemicals">Chemicals</a>
+                        <a href="products.html?category=plywood">Plywood & Boards</a>
+                    </div>
+                    <div class="footer-category-col">
+                        <a href="products.html?category=textiles">Textiles & Fabrics</a>
+                        <a href="products.html?category=engineering">Engineering Goods</a>
+                        <a href="products.html?category=electronics">Electronics</a>
+                        <a href="products.html?category=building">Building Materials</a>
+                        <a href="products.html?category=leather">Leather & Leather Goods</a>
+                    </div>
+                    <div class="footer-category-col">
+                        <a href="products.html?category=handicrafts">Handicrafts</a>
+                        <a href="products.html?category=gems">Gems & Jewelry</a>
+                        <a href="products.html?category=toys">Toys & Games</a>
+                        <a href="products.html?category=consumer">Consumer Goods</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="home-footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2026 Evergrade. All rights reserved.</p>
+                </div>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        // Mentorship card selection
+        document.querySelectorAll('.mentorship-card').forEach(card => {
+            card.addEventListener('click', function (e) {
+                // Don't hijack the button link click
+                if (e.target.closest('.plan-action a')) return;
+
+                // Remove selected state from all cards
+                document.querySelectorAll('.mentorship-card').forEach(c => {
+                    c.classList.remove('selected-plan');
+                    const btn = c.querySelector('.plan-action .btn');
+                    if (btn) {
+                        btn.classList.remove('btn-primary');
+                        btn.classList.add('btn-outline-dark');
+                    }
+                });
+
+                // Add selected state to clicked card
+                this.classList.add('selected-plan');
+                const activeBtn = this.querySelector('.plan-action .btn');
+                if (activeBtn) {
+                    activeBtn.classList.remove('btn-outline-dark');
+                    activeBtn.classList.add('btn-primary');
+                }
+            });
+        });
+
+        // Set initial selected state for Starter card
+        const initialSelected = document.querySelector('.mentorship-card.selected-plan');
+        if (initialSelected) {
+            const btn = initialSelected.querySelector('.plan-action .btn');
+            if (btn) {
+                btn.classList.remove('btn-outline-dark');
+                btn.classList.add('btn-primary');
+            }
+        }
+    </script>
+
+    <!-- Consultation Scheduling Modal -->
+    <div class="product-modal-overlay" id="consultationModal">
+        <div class="product-modal product-modal-wide">
+            <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+            <div class="modal-header">
+                <div style="display:flex;align-items:center;gap:12px;margin-bottom:4px;">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8792B" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                    </svg>
+                    <h2>Schedule a Free Consultation</h2>
+                </div>
+                <p style="color:#6b7280;font-size:0.95rem;">Fill in your details and pick a convenient time. Our trade
+                    expert will call you.</p>
+            </div>
+            <form class="modal-form" id="consultationForm">
+                <!-- EmailJS integration - no hidden inputs needed here, handled in JS -->
+
+                <div class="form-grid-2">
+                    <div class="form-group">
+                        <label for="consult-fullname">Full Name *</label>
+                        <input type="text" id="consult-fullname" name="name" placeholder="Your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="consult-company">Company Name *</label>
+                        <input type="text" id="consult-company" name="company" placeholder="Your company" required>
+                    </div>
+                </div>
+                <div class="form-grid-2">
+                    <div class="form-group">
+                        <label for="consult-email">Email Address *</label>
+                        <input type="email" id="consult-email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="consult-phone">Phone Number *</label>
+                        <input type="tel" id="consult-phone" name="phone" placeholder="+91 XXXXXXXXXX" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="consult-service">Service You're Interested In *</label>
+                    <select id="consult-service" name="service_interest" required>
+                        <option value="">Select a service</option>
+                        <option value="Documentation Support">Documentation Support</option>
+                        <option value="Trade Finance">Trade Finance</option>
+                        <option value="Compliance Guidance">Compliance Guidance</option>
+                        <option value="Mentorship Program - Free">Mentorship Program – Free</option>
+                        <option value="Mentorship Program - Starter">Mentorship Program – Starter</option>
+                        <option value="Mentorship Program - Pro">Mentorship Program – Pro</option>
+                        <option value="General Trade Consultation">General Trade Consultation</option>
+                    </select>
+                </div>
+                <div class="form-grid-2">
+                    <div class="form-group">
+                        <label for="consult-date">Preferred Date *</label>
+                        <input type="date" id="consult-date" name="preferred_date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="consult-time">Preferred Time Slot *</label>
+                        <select id="consult-time" name="preferred_time" required>
+                            <option value="">Select a time slot</option>
+                            <option value="09:00 - 10:00 AM">09:00 – 10:00 AM</option>
+                            <option value="10:00 - 11:00 AM">10:00 – 11:00 AM</option>
+                            <option value="11:00 - 12:00 PM">11:00 – 12:00 PM</option>
+                            <option value="12:00 - 01:00 PM">12:00 – 01:00 PM</option>
+                            <option value="02:00 - 03:00 PM">02:00 – 03:00 PM</option>
+                            <option value="03:00 - 04:00 PM">03:00 – 04:00 PM</option>
+                            <option value="04:00 - 05:00 PM">04:00 – 05:00 PM</option>
+                            <option value="05:00 - 06:00 PM">05:00 – 06:00 PM</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="consult-notes">Additional Notes</label>
+                    <textarea id="consult-notes" name="notes"
+                        placeholder="Briefly describe what you'd like to discuss..." rows="3"></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn btn-outline modal-cancel-btn">Cancel</button>
+                    <button type="submit" class="btn btn-primary">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                        Book Consultation
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Consultation Modal Logic
+        (function () {
+            const modal = document.getElementById('consultationModal');
+            const openBtn = document.getElementById('openConsultationModal');
+            const dateInput = document.getElementById('consult-date');
+
+            // Set min date to tomorrow
+            const tomorrow = new Date();
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            dateInput.min = tomorrow.toISOString().split('T')[0];
+
+            // Max date: 60 days from now
+            const maxDate = new Date();
+            maxDate.setDate(maxDate.getDate() + 60);
+            dateInput.max = maxDate.toISOString().split('T')[0];
+
+            function openConsultModal() {
+                modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+                setTimeout(() => {
+                    document.getElementById('consult-fullname').focus();
+                }, 100);
+            }
+
+            function closeConsultModal() {
+                modal.classList.remove('active');
+                document.body.style.overflow = '';
+                const form = document.getElementById('consultationForm');
+                if (form) form.reset();
+            }
+
+            openBtn.addEventListener('click', openConsultModal);
+
+            // Close on overlay / close btn / cancel btn
+            modal.addEventListener('click', function (e) {
+                if (e.target === modal) closeConsultModal();
+                if (e.target.classList.contains('modal-close-btn')) closeConsultModal();
+                if (e.target.classList.contains('modal-cancel-btn')) closeConsultModal();
+            });
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && modal.classList.contains('active')) {
+                    closeConsultModal();
+                }
+            });
+
+            // Form submission
+            document.getElementById('consultationForm').addEventListener('submit', async function (e) {
+                e.preventDefault();
+                const form = e.target;
+                const submitBtn = form.querySelector('button[type="submit"]');
+                const originalText = submitBtn.innerHTML;
+
+                // Collect form data
+                const formData = {
+                    name: document.getElementById('consult-fullname').value,
+                    company: document.getElementById('consult-company').value,
+                    email: document.getElementById('consult-email').value,
+                    phone: document.getElementById('consult-phone').value,
+                    service: document.getElementById('consult-service').value,
+                    date: document.getElementById('consult-date').value,
+                    time: document.getElementById('consult-time').value,
+                    notes: document.getElementById('consult-notes').value
+                };
+
+                submitBtn.innerHTML = '<span class="spinner"></span> Sending Confirmation...';
+                submitBtn.disabled = true;
+
+                try {
+                    // 1. Send Email to Admin (info@evergrade.in)
+                    await emailjs.send(
+                        "YOUR_SERVICE_ID",
+                        "YOUR_ADMIN_TEMPLATE_ID",
+                        {
+                            to_name: "Evergrade Admin",
+                            to_email: "info@evergrade.in", // Hardcoded admin email
+                            from_name: formData.name,
+                            from_email: formData.email,
+                            company: formData.company,
+                            phone: formData.phone,
+                            service_interest: formData.service,
+                            preferred_date: formData.date,
+                            preferred_time: formData.time,
+                            notes: formData.notes
+                        }
+                    );
+
+                    // 2. Send Confirmation Email to User
+                    await emailjs.send(
+                        "YOUR_SERVICE_ID",
+                        "YOUR_USER_TEMPLATE_ID",
+                        {
+                            to_name: formData.name,
+                            to_email: formData.email, // User's email from form
+                            service_interest: formData.service,
+                            preferred_date: formData.date,
+                            preferred_time: formData.time
+                        }
+                    );
+
+                    // Success UI
+                    const modalContent = form.closest('.product-modal');
+                    modalContent.innerHTML = `
+                        <button class="modal-close-btn" onclick="document.getElementById('consultationModal').classList.remove('active');document.body.style.overflow='';" aria-label="Close">&times;</button>
+                        <div class="modal-success">
+                            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <h3>Consultation Booked!</h3>
+                            <p>We have sent a confirmation email to <strong>${formData.email}</strong>.</p>
+                            <p>Our team has also been notified and will contact you shortly.</p>
+                            <button class="btn btn-primary" style="margin-top:20px;" onclick="document.getElementById('consultationModal').classList.remove('active');document.body.style.overflow='';">Close</button>
+                        </div>
+                    `;
+
+                } catch (error) {
+                    console.error('EmailJS Error:', error);
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                    alert('Failed to send confirmation. Please try again or contact us directly at info@evergrade.in');
+                }
+            });
+        })();
+    </script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore-compat.js"></script>
+    <script src="js/firebase-init.js"></script>
+    <script src="js/auth-modal.js"></script>
+    <script src="js/nav-auth.js"></script>
+</body>
+
+</html>
